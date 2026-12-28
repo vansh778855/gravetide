@@ -1,0 +1,13 @@
+How people and the dead move in Gravetide was recorded from real people.
+
+100STYLE dataset by Ian Mason, Sebastian Starke and Taku Komura
+  "Real-Time Style Modelling of Human Locomotion via Feature-Wise Transformations and Local Motion Phases"
+  https://ianxmason.github.io/100style/
+  Licence: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+  Changed for this game: short parts were chosen, fitted to other bodies, looped, and in places slowed, quickened or widened.
+
+Carnegie Mellon University Graphics Lab Motion Capture Database, http://mocap.cs.cmu.edu
+  The data used in this project was obtained from mocap.cs.cmu.edu.
+  The database was created with funding from NSF EIA-0196217.
+  BVH conversion by B. Hahne (cgspeed.com), copy by una-dinosauria/cmu-mocap on GitHub.
+  Changed for this game in the same way.
