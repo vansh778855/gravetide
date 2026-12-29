@@ -1,7 +1,7 @@
 {
   "name": "Gravetide",
   "short_name": "Gravetide",
-  "description": "Build a shelter by day. Hold it by night. Up to four survivors.",
+  "description": "Build a shelter by day. Hold it by night. Up to six survivors.",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
